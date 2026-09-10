@@ -1,9 +1,14 @@
 # AV TECHNOLOGY
 
-- Rebranding ID: 690dad1af8e69b5f1e63f0a7
-- User ID: 690dac54f8e69b5f1e63cac1
-- App name: AV TECHNOLOGY
-- Product name: Button Sender
+AV TECHNOLOGY by AV TECHNOLOGY.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/b9b178cf-e2af-4669-8020-d20f40caab06.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/b9b178cf-e2af-4669-8020-d20f40caab06.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/690dad1af8e69b5f1e63f0a7/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **AV TECHNOLOGY** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/690dad1af8e69b5f1e63f0a7/releases/latest) and reinstall.
